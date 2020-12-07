@@ -77,18 +77,9 @@ $ sudo chmod 777 public/tmp
 $ sudo chmod 777 public/tmp/NAME.cache
 </code></pre>
 <h3>Step 6 — Configure Arcturus Morningstar</h3>
-<pre><code>Insert the EMU inside "home/Arcturus (Create the Arcturus map in /home/)"
+<pre><code>Insert the EMU inside "home/Arcturus" (Create the Arcturus map in /home/)
+<br>
 $ unzip filename.zip
-$ cd /home/Arcturus
-</code></pre>
-<p>Import Morningstar database to mariadb-mysql
-Fill in your username and password you already setup in Step 2 — Installing MariaDB.</p>
-<pre><code>$ mysql -u username -p database &lt; /home/Arcturus/morningstar-base-2-3.0.sql
-	&gt; enter password
-</code></pre>
-<p><strong>Wait untill its done...</strong></p>
-<p>Edit config.ini and change default database settings to your database settings.</p>
-<pre><code>$ sudo nano config.ini
 </code></pre>
 <p>Linux is built that when you close your SSH your session will be lost and everything will close
 That means that if your emulator is running it will be closed when you close your session.
@@ -99,6 +90,6 @@ $ sudo apt install default-jre
 $ sudo screen
 </code></pre>
 <p><strong>Press space 2 times.</strong></p>
-<pre><code>$ java -jar Habbo-2.2.2-jar-with-dependencies.jar
+<pre><code>$ java -jar FILENAME.jar
 </code></pre>
-<p>Emulator is now running, to run it in the background <code>press ctrl - a + b</code>.</p>
+<p>Emulator is now running, to run it in the background.</p>
