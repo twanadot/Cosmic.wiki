@@ -8,8 +8,6 @@ $ sudo mysql_secure_installation
 
 $ sudo mariadb
 </code></pre>
-<p>For increased security, it’s best to have dedicated user accounts with less expansive privileges set up for every database, especially if you plan on having multiple databases hosted on your server. To demonstrate such a setup, we’ll create a database named example_database and a user named example_user, but you can replace these names with different values.
-To create a new database, run the following command from your MariaDB console:</p>
 <p><code>MariaDB [(none)] =&gt;</code></p>
 <ol>
 <li><code>CREATE DATABASE example_database;</code></li>
