@@ -104,38 +104,3 @@ $ sudo screen
 <pre><code>$ java -jar Habbo-2.2.2-jar-with-dependencies.jar
 </code></pre>
 <p>Emulator is now running, to run it in the background <code>press ctrl - a + b</code>.</p>
-<h3>
-<a id="user-content-step-7--install-morningstar-catalogue" class="anchor" href="#step-7--install-morningstar-catalogue" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 7 — Install Morningstar Catalogue</h3>
-<pre><code>$ sudo mkdir /var/www/images.example.com
-$ sudo cd /var/www/images.example.com
-$ sudo wget https://git.krews.org/morningstar/morningstar-catalogue/-/archive/master/morningstar-catalogue-master.zip
-
-$ unzip morningstar-catalogue-master.zip
-
-$ mysql -u username -p database &lt; /var/www/images.example.com/morningstar-catalogue-master/SQL/catalog_clothing.sql
-	&gt; enter password
-$ mysql -u username -p database &lt; /var/www/images.example.com/morningstar-catalogue-master/SQL/catalog_club_offers.sql
-	&gt; enter password
-$ mysql -u username -p database &lt; /var/www/images.example.com/morningstar-catalogue-master/SQL/catalog_featured_pages.sql
-	&gt; enter password
-$ mysql -u username -p database &lt; /var/www/images.example.com/morningstar-catalogue-master/SQL/catalog_items.sql
-	&gt; enter password	
-$ mysql -u username -p database &lt; /var/www/images.example.com/morningstar-catalogue-master/SQL/catalog_pages.sql
-	&gt; enter password
-$ mysql -u username -p database &lt; /var/www/images.example.com/morningstar-catalogue-master/SQL/gift_wrappers.sql
-	&gt; enter password
-$ mysql -u username -p database &lt; /var/www/images.example.com/morningstar-catalogue-master/SQL/items_base.sql
-	&gt; enter password
-
-$ mv /var/www/images.example.com/morningstar-catalogue-master/SWF/ms-swf /var/www/images.example.com/library
-
-$ cd /var/www/images.example.com/library/gamedata
-
-$ sed -i -- 's/localhost/images.example.com/g' external_variables.txt
-$ sed -i -- 's/ms-swf/library/g' external_variables.txt
-
-$ cd override
-	
-$ sed -i -- 's/localhost/images.example.com/g' external_override_variables.txt
-$ sed -i -- 's/ms-swf/library/g' external_override_variables.txt
-</code></pre>
