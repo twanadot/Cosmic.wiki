@@ -69,7 +69,8 @@ server{
 <br>
 Insert the CMS inside "/var/www/html/"
 $ unzip filename.zip
-
+<br>
+<br>
 $ sudo chmod 777 App
 $ sudo chmod 777 public
 $ sudo chmod 777 public/tmp
