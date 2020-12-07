@@ -31,7 +31,7 @@ $ sudo apt-get install nginx php7.4-fpm
 <h3>Step 4 — Configuring Nginx to Use the PHP Processor</h3>
 <pre><code>$ sudo nano /etc/nginx/sites-available/default
 </code></pre>
-<p>Open the new file you created in your text editor with sudo privileges and paste the code below.</p>
+<p>Open the default file and insert this code below</p>
 <pre><code>server {
 	listen 80;
 	listen [::]:80;
@@ -63,36 +63,7 @@ server{
 	}
 }
 </code></pre>
-<p>Next, we need to modify the server_name to match requests for our first domain. We can additionally add any aliases that we want to match. We will add a <a href="http://www.example.com" rel="nofollow">www.example.com</a> alias to demonstrate.</p>
-<p><strong>Create the Second Server Block File</strong></p>
-<pre><code>$ sudo nano /etc/nginx/sites-available/images.example.com
-</code></pre>
-<p>Open the new file you created in your text editor with sudo privileges and paste the code below.</p>
-<pre><code>server {
-	listen 80;
-	listen [::]:80;
-
-	root /var/www/images.example.com;
-	index index.html index.htm;
-
-	server_name images.example.com www.images.example.com;
-
-	location / {
-		try_files $uri $uri/ /index.php?$query_string;
-	}
-}
-</code></pre>
-<p><strong>Step Four: Enable your Server Blocks and Restart Nginx</strong></p>
-<p>Now that we have our server block files, we need to enable them. We can do this by creating symbolic links from these files to the sites-enabled directory, which Nginx reads from during startup.</p>
-<p>We can create these links by typing:</p>
-<pre><code>$ sudo ln -s /etc/nginx/sites-available/example.com /etc/nginx/sites-enabled/
-$ sudo ln -s /etc/nginx/sites-available/images.example.com /etc/nginx/sites-enabled/
-</code></pre>
-<p>restart Nginx to enable your changes:</p>
-<pre><code>$ sudo systemctl reload nginx
-</code></pre>
-<h3>
-<a id="user-content-step-5--install-cosmic" class="anchor" href="#step-5--install-cosmic" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 5 — Install Cosmic</h3>
+<h3>Step 5 — Install Cosmic</h3>
 <pre><code>$ sudo mkdir /var/www/example.com
 $ cd /var/www/example.com
 
