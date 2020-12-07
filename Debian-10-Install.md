@@ -15,6 +15,17 @@ $ sudo mariadb
 <li><code>  FLUSH PRIVILEGES;</code></li>
 <li><code> exit;</code></li>
 </ol>
+<h3>To allow remote database connection</h3>
+<pre><code>$ sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
+</code></pre>
+<p>Open the 50-server.cnf file and replace this code below</p>
+<pre><code>bind-address            = 127.0.0.1
+</code></pre>
+<p><strong>To this</strong></p>
+<pre><code>bind-address            = 0.0.0.0
+<br>
+$ systemctl restart mariadb
+</code></pre>
 <h3>Step 3 — Installing PHP</h3>
 <pre><code>$ sudo apt update
 $ sudo sudo apt upgrade -y &amp;&amp; sudo reboot
@@ -93,14 +104,4 @@ $ sudo screen
 <pre><code>$ java -jar FILENAME.jar
 </code></pre>
 <p>Emulator is now running.</p>
-'
-<h3>Step 7 — To allow remote database connection</h3>
-<pre><code>$ sudo nano /etc/mysql/mariadb.conf.d/50-server.cnf
-</code></pre>
-<p>Open the 50-server.cnf file and replace this code below</p>
-<pre><code>bind-address            = 127.0.0.1
-</code></pre>
-<p><strong>To this</strong></p>
-<pre><code>bind-address            = 0.0.0.0
-</code></pre>
 
