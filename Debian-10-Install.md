@@ -92,4 +92,4 @@ $ sudo screen
 <p><strong>Press space 2 times.</strong></p>
 <pre><code>$ java -jar FILENAME.jar
 </code></pre>
-<p>Emulator is now running, to run it in the background.</p>
+<p>Emulator is now running.</p>
