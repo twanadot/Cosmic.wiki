@@ -77,11 +77,9 @@ $ sudo chmod 777 public/tmp
 $ sudo chmod 777 public/tmp/NAME.cache
 </code></pre>
 <h3>Step 6 — Configure Arcturus Morningstar</h3>
-<pre><code>$ mkdir /home/Arcturus
+<pre><code>Insert the EMU inside "home/Arcturus (Create the Arcturus map in /home/)"
+$ unzip filename.zip
 $ cd /home/Arcturus
-$ wget https://git.krews.org/morningstar/Arcturus-Community/uploads/79714cdd8e8a45d3d8eab3d79608d8bf/2-3-0.zip
-
-$ unzip 2-3-0.zip
 </code></pre>
 <p>Import Morningstar database to mariadb-mysql
 Fill in your username and password you already setup in Step 2 — Installing MariaDB.</p>
