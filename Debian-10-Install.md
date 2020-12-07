@@ -66,6 +66,7 @@ server{
 <h3>Step 5 — Install Cosmic</h3>
 <pre><code>$ sudo apt-get install unzip
 
+
 Insert the CMS inside "/var/www/html/"
 $ unzip filename.zip
 
