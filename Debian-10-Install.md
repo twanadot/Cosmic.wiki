@@ -23,14 +23,10 @@ $ sudo apt -y install lsb-release apt-transport-https ca-certificates
 $ sudo wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg
 $ echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/php.list
 $ sudo apt upgrade
-</code></pre>
-<p>To install the php-fpm and php-mysql packages, run:</p>
-<pre><code>$ sudo apt-get install nginx php7.4-fpm
 $ sudo apt install php7.4-common php7.4-mysql php7.4-xml php7.4-xmlrpc php7.4-curl php7.4-gd php7.4-imagick php7.4-cli php7.4-dev php7.4-imap php7.4-mbstring php7.4-opcache php7.4-soap php7.4-zip php7.4-intl -y
+$ sudo apt-get install nginx php7.4-fpm
 </code></pre>
-<p>Check if PHP7.4 is succesfully installed</p>
-<pre><code>$ php-fpm7.4 -v
-</code></pre>
+
 <h3>
 <a id="user-content-step-4--configuring-nginx-to-use-the-php-processor" class="anchor" href="#step-4--configuring-nginx-to-use-the-php-processor" aria-hidden="true"><svg class="octicon octicon-link" viewbox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Step 4 — Configuring Nginx to Use the PHP Processor</h3>
 <p>Create Server Block Files for Each Domain, your root domain and images where the SWF is located.
